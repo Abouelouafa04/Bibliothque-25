@@ -1,0 +1,12 @@
+/* Minimal stylesheet to avoid 404 and provide small defaults */
+:root {
+  --bg: #f9fafb;
+}
+html, body, #root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+}
+/* Add any custom utility overrides below */
